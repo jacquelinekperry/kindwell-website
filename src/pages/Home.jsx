@@ -6,6 +6,13 @@ import { SERVICES, servicePath } from '../services.js';
 
 export const PILLARS = SERVICES;
 
+const HOME_STATS = [
+  ['10+ years', 'leading marketing for billion-dollar brands and small businesses'],
+  ['$16M+', 'in annual ad budgets managed'],
+  ['4-6x', 'return on ad spend'],
+  ['15-28%', 'lead growth'],
+];
+
 const FIXES = [
   ['Reporting you can actually read.', 'We keep tracking and reporting simple, so you always know what your money is doing.'],
   ['Every dollar tied to your goals.', 'Spend is measured against leads, revenue or growth. Not vanity metrics.'],
@@ -43,6 +50,20 @@ export default function Home() {
             <span><strong>No long-term</strong> contracts</span>
             <span><strong>Former CMO</strong> with 10+ years of experience</span>
             <span><strong>Billion-dollar brands</strong> and small businesses</span>
+          </div>
+        </div>
+      </section>
+
+      <section className="section section--dark section--tight">
+        <div className="container">
+          <span className="eyebrow">Results from our founder's in-house work</span>
+          <div className="stat-band" style={{ marginTop: 8 }}>
+            {HOME_STATS.map(([n, l]) => (
+              <div key={l}>
+                <strong>{n}</strong>
+                <span>{l}</span>
+              </div>
+            ))}
           </div>
         </div>
       </section>
