@@ -30,9 +30,9 @@ export const INDUSTRIES = [
     trackIntro: 'From our founder’s in-house work leading marketing for home services companies large and small.',
     stats: [
       ['11', 'home services brands and companies marketed in-house'],
-      ['$10M', 'annual marketing budget managed across brands'],
-      ['+16.7%', 'year-over-year lead volume growth'],
-      ['$500K', 'in assisted revenue from lifecycle programs in six months'],
+      ['$16M', 'annual marketing budget managed'],
+      ['15-28%', 'lead growth'],
+      ['4-6x', 'return on ad spend'],
     ],
     // Company names shown in the track record. Leave empty to hide.
     brands: ['Vivint', 'ATTYX', 'A nine-brand, private equity-backed home services platform'],
@@ -41,6 +41,7 @@ export const INDUSTRIES = [
       ['Reporting and call tracking', 'Board-level reporting plus call tracking and reporting that tie marketing to booked jobs and revenue.'],
       ['Manufacturer co-op programs', 'Rolled out an HVAC manufacturer co-op marketing program across five brands.'],
       ['Brand and sponsorships', 'Led rebrands and activated sponsorships, including a three-brand NHL partnership and a pro soccer team.'],
+      ['Lifecycle programs', 'Built customer email and text programs across brands that added $500K in assisted revenue within six months.'],
       ['Website redesigns and refreshes', 'Led website redesigns and refreshes across brands, built to turn more visits into calls and bookings.'],
       ['SEO and AI optimization', 'Built an AI visibility program across ChatGPT, Perplexity and Google AI, lifting AI visibility 15%.'],
     ],
