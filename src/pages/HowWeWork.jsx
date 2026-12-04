@@ -32,7 +32,7 @@ const STEPS = [
 export const FAQS = [
   [
     'How is this different from hiring an agency?',
-    'You work directly with a senior consultant who has run marketing from the client side. There is no account manager in the middle, no junior team doing the work, and no 12-month contract.',
+    'You work directly with a senior consultant who has run marketing from the client side. There is no account manager in the middle, no junior team doing the work, and no long-term contract.',
   ],
   [
     'What does the 8% fee cover?',
@@ -108,7 +108,7 @@ export default function HowWeWork() {
             </div>
             <div className="card">
               <h3>Short first term</h3>
-              <p className="muted">3 to 6 months to prove it out, then month to month. No 12-month lock-ins.</p>
+              <p className="muted">3 to 6 months to prove it out, then month to month. No long-term lock-ins.</p>
             </div>
             <div className="card">
               <h3>Your accounts, your data</h3>

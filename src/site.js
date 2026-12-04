@@ -20,9 +20,9 @@ export const PAGES = [
   {
     name: 'Home',
     path: '/',
-    title: 'Kindwell Marketing | San Diego Marketing Agency and Growth Consulting',
+    title: 'Kindwell Marketing | Honest Growth Marketing Agency in San Diego',
     description:
-      'San Diego growth consulting and marketing for home services, health care, law firms and local businesses. Paid search, Local Services Ads and local SEO, led by a former CMO.',
+      'Honest, results-driven growth marketing for small businesses and growing companies. Paid media, AI search, websites and local search, led by a former CMO.',
   },
   {
     name: 'Services',
@@ -34,9 +34,9 @@ export const PAGES = [
   {
     name: 'Industries',
     path: '/industries/',
-    title: 'Industries We Serve | Home Services, Health Care, Legal, Tech | Kindwell',
+    title: 'Industries We Serve | Home Services, Health Care, Tech, Small Business | Kindwell',
     description:
-      'Growth consulting for home services companies, health care practices, law firms, consumer tech companies and local businesses.',
+      'Growth marketing for home services companies, health care practices, tech companies and small and local businesses.',
   },
   ...INDUSTRIES.map((i) => ({
     name: `Industry: ${i.name}`,
@@ -62,19 +62,19 @@ export const PAGES = [
     path: '/how-we-work/',
     title: 'How We Work and Pricing | Kindwell Marketing',
     description:
-      'Start with a free growth audit, then a strategy sprint, a fractional growth lead or full management at 8% of ad spend. No 12-month contracts.',
+      'Start with a free audit, then a strategy sprint, a fractional growth lead or full management at 8% of ad spend. No long-term contracts.',
   },
   {
     name: 'About',
     path: '/about/',
     title: 'About | Kindwell Marketing',
     description:
-      'Meet Jacqueline Perry, founder of Kindwell. 10+ years leading marketing in-house, including CMO of a nine-brand home services platform and app growth at Uber.',
+      'Meet Jacqueline Perry, founder of Kindwell. Former CMO with 10+ years leading marketing at private equity and venture-backed companies, Uber and small businesses.',
   },
   {
     name: 'Free Audit',
     path: '/free-audit/',
-    title: 'Request a Free Growth Audit | Kindwell Marketing',
+    title: 'Request a Free Marketing Audit | Kindwell Marketing',
     description:
       'Get a plain-language review of your ads, Google Business Profile, reviews, website and AI visibility, with the first fixes to make.',
   },

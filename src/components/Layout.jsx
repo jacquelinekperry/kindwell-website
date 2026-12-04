@@ -47,7 +47,7 @@ function Header() {
             </NavLink>
           ))}
           <Link to={PATHS['Free Audit']} className="btn btn--primary btn--sm">
-            Free growth audit
+            Free audit
           </Link>
         </nav>
       </div>
@@ -64,8 +64,8 @@ function Footer() {
           <div style={{ maxWidth: 360 }}>
             <Logo light />
             <p style={{ marginTop: 16 }}>
-              Growth consulting for home services, health care, law firms, consumer tech and local businesses.
-              Based in San Diego, working with clients across the county and nationwide.
+              An honest marketing partner in your corner. Seasoned, hands-on growth marketing without the
+              price tag or the baggage of a big agency. Based in San Diego, working with clients across the US.
             </p>
           </div>
           <div>
@@ -105,12 +105,12 @@ function Footer() {
 
 export function CtaBand({
   title = 'Find out what your marketing should be doing for you.',
-  body = 'Start with a free growth audit. You get a plain-language read on what is working, what is wasting money, and what to fix first. No pitch deck, no obligation.',
+  body = 'Start with a free audit of what you are doing today. We look at where the biggest opportunities are and show you, honestly, where we can help.',
 }) {
   return (
     <section className="section section--dark cta-band">
       <div className="container">
-        <span className="eyebrow">Free growth audit</span>
+        <span className="eyebrow">Free audit</span>
         <h2>{title}</h2>
         <p className="lead muted" style={{ margin: '0 auto' }}>{body}</p>
         <div className="btn-row">

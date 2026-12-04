@@ -13,7 +13,7 @@ export default function FreeAudit() {
       <section className="hero">
         <div className="container split" style={{ alignItems: 'start' }}>
           <div>
-            <span className="eyebrow">Free growth audit</span>
+            <span className="eyebrow">Free audit</span>
             <h1 style={{ fontSize: 'clamp(2.2rem, 4.4vw, 3.2rem)' }}>See what your marketing is really doing.</h1>
             <p className="lead muted">
               Tell us a little about your business. We'll review your footprint and send back a
@@ -74,9 +74,8 @@ export default function FreeAudit() {
                   <option value="" disabled>Choose one</option>
                   <option>Home services</option>
                   <option>Health care practice</option>
-                  <option>Law firm</option>
-                  <option>Local business</option>
-                  <option>Consumer tech</option>
+                  <option>Small or local business</option>
+                  <option>Technology</option>
                   <option>Other</option>
                 </select>
               </div>

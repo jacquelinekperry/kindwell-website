@@ -280,3 +280,9 @@ p { margin: 0 0 1em; }
 .brand-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; margin-top: 40px; padding: 24px 0; border-top: 1px solid #3A4A61; border-bottom: 1px solid #3A4A61; }
 .brand-strip span { color: #8A94A3; font-size: 13px; text-transform: uppercase; letter-spacing: 0.12em; }
 .brand-strip strong { font-family: var(--font-display); font-size: 1.1rem; color: var(--cream-100); }
+
+.card--featured { border: 2px solid var(--amber-500) !important; }
+.section--dark .card--featured { background: var(--navy-700); box-shadow: 0 0 32px rgba(232,162,58,0.18); }
+.card--featured h3::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--amber-500); box-shadow: 0 0 10px rgba(232,162,58,0.8); margin-right: 10px; vertical-align: middle; }
+.fixes li { margin-bottom: 16px; }
+.fixes strong { color: var(--navy-800); }

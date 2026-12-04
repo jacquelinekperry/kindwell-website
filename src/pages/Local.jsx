@@ -65,7 +65,7 @@ export function LocalHub() {
           </div>
           <div>
             <p className="lead muted">
-              When someone in Chula Vista or Escondido searches for a plumber, a chiropractor or a lawyer, Google
+              When someone in Chula Vista or Escondido searches for a plumber, a chiropractor or a dentist, Google
               shows the map first. The businesses in those top spots get most of the calls.
             </p>
             <p className="muted">

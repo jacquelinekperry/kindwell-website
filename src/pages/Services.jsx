@@ -10,28 +10,29 @@ const PLAIN = [
 ];
 
 const DETAIL = {
-  '01': [
+  paid: [
+    'You own your ad accounts and data, always',
     'Channel mix and budget plan built from your goal, market and margins',
     'Account builds, restructures and launches',
     'Ongoing bid, budget and creative management',
     'Monthly reporting on calls, booked jobs and revenue',
     'Guidance on landing pages and call tracking',
   ],
-  '02': [
+  local: [
     'Google Business Profile setup, cleanup and ongoing posts',
     'Local Services Ads profile and verification',
     'Review generation and responses in your voice',
     'Consistent name, address and phone across listings',
     'Service page and website recommendations',
   ],
-  '04': [
+  web: [
     'New sites and redesigns built for speed and mobile',
     'Moves from WordPress, Wix or Squarespace that keep your existing search rankings',
     'Service, condition and location pages written around real searches',
     'Clear calls to call, book or request a quote on every page',
     'Hosting, updates and new pages as your business grows',
   ],
-  '03': [
+  brand: [
     'A clear point of view that sets you apart locally',
     'Content that answers the questions customers actually ask',
     'Checks on how AI tools describe and recommend you',
@@ -65,10 +66,10 @@ export default function Services() {
             <div className="card">
               <h3>What's included</h3>
               <ul className="list-check">
-                {DETAIL[p.n].map((d) => <li key={d}>{d}</li>)}
+                {DETAIL[p.key].map((d) => <li key={d}>{d}</li>)}
               </ul>
               <p className="muted" style={{ fontSize: 15, marginTop: 16 }}>
-                {p.n === '04' ? 'Includes' : 'Channels'}: {p.items.join(', ')}
+                {p.key === 'paid' ? 'Channels' : 'Includes'}: {p.items.join(', ')}
               </p>
             </div>
           </div>

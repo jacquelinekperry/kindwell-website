@@ -5,7 +5,7 @@ import { PATHS } from '../site.js';
 
 export function IndustryCards({ exclude }) {
   return (
-    <div className={`grid ${exclude ? 'grid--4' : 'grid--3'}`}>
+    <div className={`grid ${exclude ? 'grid--3' : 'grid--4'}`}>
       {INDUSTRIES.filter((i) => i.slug !== exclude).map((i) => (
         <Link key={i.slug} to={industryPath(i.slug)} className="card card--link">
           <h3>{i.name}</h3>
@@ -23,10 +23,10 @@ export function IndustriesHub() {
       <section className="hero" style={{ paddingBottom: 64 }}>
         <div className="container">
           <span className="eyebrow">Industries</span>
-          <h1>Growth consulting for businesses that live on new customers.</h1>
+          <h1>Growth marketing for businesses that live on new customers.</h1>
           <p className="lead muted">
-            Every industry buys differently. A water heater emergency, a new patient visit and a signed
-            legal case each need their own plan. These are the industries we know best.
+            Every industry buys differently. A water heater emergency, a new patient visit and a software
+            demo each need their own plan. These are the industries we know best.
           </p>
         </div>
       </section>
@@ -52,7 +52,7 @@ export function IndustryPage({ slug }) {
           <h1>{ind.headline}</h1>
           <p className="lead muted">{ind.intro}</p>
           <div className="btn-row" style={{ marginTop: 32 }}>
-            <Link to={PATHS['Free Audit']} className="btn btn--primary">Get a free growth audit</Link>
+            <Link to={PATHS['Free Audit']} className="btn btn--primary">Get a free audit</Link>
           </div>
           <div className="goals" style={{ marginTop: 40 }}>
             {ind.who.map((w) => <span key={w} className="goal">{w}</span>)}
