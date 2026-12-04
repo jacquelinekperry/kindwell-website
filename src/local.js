@@ -27,7 +27,7 @@ export const CITIES = [
     region: 'South Bay',
     areas: ['Bonita', 'Sunnyside', 'Sweetwater', 'Bonita Highlands'],
     intro:
-      'Bonita is a small, close-knit community between Chula Vista and National City, and it is where Kindwell is based.',
+      'Bonita is a small, close-knit community between Chula Vista and National City, known for its equestrian trails and quiet neighborhoods.',
     market:
       'As an unincorporated area, Bonita often gets lumped in with Chula Vista or National City in search results and map listings. Businesses here compete with neighbors a few miles away, and residents lean heavily on reviews and word of mouth.',
     tips: [
@@ -131,7 +131,7 @@ export const CITIES = [
 export const LOCAL_FAQS = [
   [
     'Are you a San Diego marketing agency?',
-    'Yes. Kindwell is a San Diego growth consulting and marketing practice based in the South Bay. We work with local businesses across the county, and with companies outside San Diego on paid growth and strategy.',
+    'Yes. Kindwell is a San Diego growth consulting and marketing practice based in San Diego. We work with local businesses across the county, and with companies outside San Diego on paid growth and strategy.',
   ],
   [
     'Do you meet with clients in person?',

@@ -55,7 +55,7 @@ export const PAGES = [
     name: `City: ${c.name}`,
     path: cityPath(c.slug),
     title: `${c.name} Marketing Agency | Local SEO and Google Ads | Kindwell`,
-    description: `Local marketing for ${c.name} businesses: Google Business Profile, reviews, local SEO and Google Ads from a San Diego growth consultant based in the South Bay.`,
+    description: `Local marketing for ${c.name} businesses: Google Business Profile, reviews, local SEO and Google Ads from a San Diego-based growth consultant.`,
   })),
   {
     name: 'How We Work',

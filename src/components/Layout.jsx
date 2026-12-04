@@ -65,7 +65,7 @@ function Footer() {
             <Logo light />
             <p style={{ marginTop: 16 }}>
               Growth consulting for home services, health care, law firms, consumer tech and local businesses.
-              Based in San Diego's South Bay, working with clients across the county and nationwide.
+              Based in San Diego, working with clients across the county and nationwide.
             </p>
           </div>
           <div>

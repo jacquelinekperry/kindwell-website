@@ -168,7 +168,7 @@ export default function Home() {
         <div className="container split">
           <div>
             <span className="eyebrow">Local marketing</span>
-            <h2>A San Diego marketing partner with South Bay roots.</h2>
+            <h2>A San Diego marketing partner for local growth.</h2>
             <p className="muted">
               We help San Diego businesses show up first on Google Maps, earn more reviews and turn nearby
               searches into calls. From Chula Vista to Escondido.

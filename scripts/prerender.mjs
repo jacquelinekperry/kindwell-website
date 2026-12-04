@@ -42,7 +42,7 @@ async function main() {
     description: 'Growth consulting for home services companies, local practices and consumer brands.',
     areaServed: [{ '@type': 'AdministrativeArea', name: 'San Diego County, CA' }, ...CITIES.map((c) => ({ '@type': 'City', name: `${c.name}, CA` }))],
     image: SITE_URL + '/assets/jacqueline-perry.jpg',
-    address: { '@type': 'PostalAddress', addressLocality: 'Bonita', addressRegion: 'CA', addressCountry: 'US' },
+    address: { '@type': 'PostalAddress', addressLocality: 'San Diego', addressRegion: 'CA', addressCountry: 'US' },
     founder: { '@type': 'Person', name: 'Jacqueline Perry', jobTitle: 'Founder and Principal Consultant' },
     knowsAbout: ['Paid search', 'Local Services Ads', 'Google Business Profile', 'Local SEO', 'AI search visibility'],
   };

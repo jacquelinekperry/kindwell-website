@@ -52,7 +52,7 @@ export default function About() {
             led marketing in-house, at billion-dollar companies and at small businesses, and I spent a lot
             of that time hiring and managing agencies.
           </p>
-          <p className="muted">Based in San Diego's South Bay.</p>
+          <p className="muted">Based in San Diego.</p>
           </div>
           <img
             className="headshot"
