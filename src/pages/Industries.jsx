@@ -1,0 +1,121 @@
+import { Link } from 'react-router-dom';
+import Layout, { CtaBand } from '../components/Layout.jsx';
+import { INDUSTRIES, industryPath } from '../industries.js';
+import { PATHS } from '../site.js';
+
+export function IndustryCards({ exclude }) {
+  return (
+    <div className={`grid ${exclude ? 'grid--4' : 'grid--3'}`}>
+      {INDUSTRIES.filter((i) => i.slug !== exclude).map((i) => (
+        <Link key={i.slug} to={industryPath(i.slug)} className="card card--link">
+          <h3>{i.name}</h3>
+          <p className="muted">{i.short}</p>
+          <span className="card__more">Learn more</span>
+        </Link>
+      ))}
+    </div>
+  );
+}
+
+export function IndustriesHub() {
+  return (
+    <Layout>
+      <section className="hero" style={{ paddingBottom: 64 }}>
+        <div className="container">
+          <span className="eyebrow">Industries</span>
+          <h1>Growth consulting for businesses that live on new customers.</h1>
+          <p className="lead muted">
+            Every industry buys differently. A water heater emergency, a new patient visit and a signed
+            legal case each need their own plan. These are the industries we know best.
+          </p>
+        </div>
+      </section>
+      <section className="section section--white">
+        <div className="container">
+          <IndustryCards />
+        </div>
+      </section>
+      <CtaBand />
+    </Layout>
+  );
+}
+
+export function IndustryPage({ slug }) {
+  const ind = INDUSTRIES.find((i) => i.slug === slug);
+  return (
+    <Layout>
+      <section className="hero" style={{ paddingBottom: 64 }}>
+        <div className="container">
+          <span className="eyebrow">
+            <Link to={PATHS.Industries} style={{ textDecoration: 'none' }}>Industries</Link> / {ind.name}
+          </span>
+          <h1>{ind.headline}</h1>
+          <p className="lead muted">{ind.intro}</p>
+          <div className="btn-row" style={{ marginTop: 32 }}>
+            <Link to={PATHS['Free Audit']} className="btn btn--primary">Get a free growth audit</Link>
+          </div>
+          <div className="goals" style={{ marginTop: 40 }}>
+            {ind.who.map((w) => <span key={w} className="goal">{w}</span>)}
+          </div>
+        </div>
+      </section>
+
+      <section className="section section--white">
+        <div className="container split" style={{ alignItems: 'start' }}>
+          <div>
+            <span className="eyebrow">What we hear</span>
+            <h2>Sound familiar?</h2>
+          </div>
+          <ul className="list-check">
+            {ind.challenges.map((c) => <li key={c}>{c}</li>)}
+          </ul>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow">Where we focus</span>
+            <h2>Our focus in {ind.name.toLowerCase()}</h2>
+          </div>
+          <div className="grid grid--2">
+            {ind.focus.map(([h, b]) => (
+              <div className="card" key={h}>
+                <h3>{h}</h3>
+                <p className="muted">{b}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section section--white">
+        <div className="container split">
+          <div>
+            <span className="eyebrow">Relevant experience</span>
+            <p className="quote" style={{ fontSize: '1.3rem' }}>{ind.proof}</p>
+          </div>
+          <div>
+            <p className="muted">
+              Every engagement is led by our founder, with no hand-offs to junior staff. We start with what you
+              want marketing to do for you and build the plan from there.
+            </p>
+            <Link to={PATHS.About} className="btn btn--ghost btn--sm">About our experience</Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow">Other industries</span>
+            <h2>We also work with</h2>
+          </div>
+          <IndustryCards exclude={slug} />
+        </div>
+      </section>
+
+      <CtaBand />
+    </Layout>
+  );
+}

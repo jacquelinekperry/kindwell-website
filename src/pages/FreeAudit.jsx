@@ -73,8 +73,9 @@ export default function FreeAudit() {
                 <select id="industry" name="industry" defaultValue="">
                   <option value="" disabled>Choose one</option>
                   <option>Home services</option>
-                  <option>Medical or wellness practice</option>
-                  <option>Local retail or storefront</option>
+                  <option>Health care practice</option>
+                  <option>Law firm</option>
+                  <option>Local business</option>
                   <option>Consumer tech</option>
                   <option>Other</option>
                 </select>

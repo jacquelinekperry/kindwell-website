@@ -1,6 +1,8 @@
 // Single source of truth for URLs, page metadata and contact details.
 // Used by the app, the sitemap generator and the prerender script.
 
+import { INDUSTRIES, industryPath } from './industries.js';
+
 export const SITE_URL = 'https://kindwellmarketing.com';
 export const BRAND = 'Kindwell Marketing';
 
@@ -29,6 +31,19 @@ export const PAGES = [
       'Growth strategy and execution across Google Search, Local Services Ads, Meta, Yelp, Google Business Profile, reviews and AI search visibility.',
   },
   {
+    name: 'Industries',
+    path: '/industries/',
+    title: 'Industries We Serve | Home Services, Health Care, Legal, Tech | Kindwell',
+    description:
+      'Growth consulting for home services companies, health care practices, law firms, consumer tech companies and local businesses.',
+  },
+  ...INDUSTRIES.map((i) => ({
+    name: `Industry: ${i.name}`,
+    path: industryPath(i.slug),
+    title: i.title,
+    description: i.description,
+  })),
+  {
     name: 'How We Work',
     path: '/how-we-work/',
     title: 'How We Work and Pricing | Kindwell Marketing',
@@ -40,7 +55,7 @@ export const PAGES = [
     path: '/about/',
     title: 'About | Kindwell Marketing',
     description:
-      'Kindwell is a growth consulting practice founded by a former multi-brand home services CMO with 10+ years leading marketing in-house.',
+      'Meet Jacqueline Perry, founder of Kindwell. 10+ years leading marketing in-house, including CMO of a nine-brand home services platform and app growth at Uber.',
   },
   {
     name: 'Free Audit',

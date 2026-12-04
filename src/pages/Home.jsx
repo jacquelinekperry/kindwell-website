@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import Layout, { CtaBand } from '../components/Layout.jsx';
 import { PATHS } from '../site.js';
+import { IndustryCards } from './Industries.jsx';
 
 export const PILLARS = [
   {
@@ -142,29 +143,16 @@ export default function Home() {
       </section>
 
       <section className="section">
-        <div className="container split">
-          <div>
-            <span className="eyebrow">Who we work with</span>
+        <div className="container">
+          <div className="section-head">
+            <span className="eyebrow">Industries</span>
             <h2>Built for businesses that grow one customer at a time.</h2>
-            <p className="muted">
+            <p className="lead muted">
               Our focus is consumer-facing growth: bringing new customers through the door, onto the
               calendar, or into the app.
             </p>
           </div>
-          <div className="grid" style={{ gap: 16 }}>
-            <div className="card">
-              <h3>Home services</h3>
-              <p className="muted">HVAC, plumbing, electrical, restoration, roofing, solar, home security and smart home. Our deepest experience.</p>
-            </div>
-            <div className="card">
-              <h3>Local practices and storefronts</h3>
-              <p className="muted">Chiropractic and medical practices, and any business that runs on appointments and foot traffic.</p>
-            </div>
-            <div className="card">
-              <h3>Consumer tech</h3>
-              <p className="muted">Smaller tech companies that need a go-to-market plan and a customer acquisition engine.</p>
-            </div>
-          </div>
+          <IndustryCards />
         </div>
       </section>
 

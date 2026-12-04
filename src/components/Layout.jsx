@@ -16,6 +16,7 @@ export function Logo({ light = false }) {
 
 const NAV = [
   ['Services', PATHS.Services],
+  ['Industries', PATHS.Industries],
   ['How We Work', PATHS['How We Work']],
   ['About', PATHS.About],
 ];
@@ -61,13 +62,14 @@ function Footer() {
           <div style={{ maxWidth: 360 }}>
             <Logo light />
             <p style={{ marginTop: 16 }}>
-              Growth consulting for home services companies, local practices and consumer brands.
+              Growth consulting for home services, health care, law firms, consumer tech and local businesses.
               Based in San Diego, working with clients nationwide.
             </p>
           </div>
           <div>
             <div className="footer__nav">
               <Link to={PATHS.Services}>Services</Link>
+              <Link to={PATHS.Industries}>Industries</Link>
               <Link to={PATHS['How We Work']}>How We Work</Link>
               <Link to={PATHS.About}>About</Link>
               <Link to={PATHS['Free Audit']}>Free Audit</Link>

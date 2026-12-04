@@ -246,3 +246,14 @@ p { margin: 0 0 1em; }
 
 .sr-only { position: absolute; left: -9999px; top: 0; }
 .sr-only:focus { left: 16px; top: 16px; z-index: 50; background: var(--white); padding: 8px 12px; border-radius: 8px; }
+
+.card--link { text-decoration: none; display: flex; flex-direction: column; transition: transform 0.15s, border-color 0.15s; }
+.card--link:hover { transform: translateY(-2px); border-color: var(--amber-500); }
+.card--link p { flex-grow: 1; }
+.card__more { font-weight: 600; font-size: 15px; color: var(--amber-600); }
+.card__more::after { content: ' \2192'; }
+
+.role { display: grid; grid-template-columns: 280px 1fr; gap: 40px; }
+.role h3 { margin-bottom: 4px; }
+.role__org { color: var(--amber-600); font-weight: 600; font-size: 15px; margin: 0; }
+@media (max-width: 760px) { .role { grid-template-columns: 1fr; gap: 12px; } }
