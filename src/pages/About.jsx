@@ -19,11 +19,11 @@ const ROLES = [
   {
     role: 'Global Performance Marketing',
     org: 'Uber',
-    summary: 'Led paid media and digital marketing for Uber Eats and rider products across 63 countries.',
+    summary: 'Led global paid media and digital marketing across 63 countries.',
     points: [
-      'Managed paid media budgets from $4M to more than $16M a year',
-      'Ran campaigns that brought new customers to the Uber and Uber Eats apps',
-      'Partnered with creative teams on ads for markets around the world',
+      'Managed paid media budgets of $16M+ a year',
+      'Ran acquisition campaigns that brought in new customers at scale',
+      'Partnered with regional and creative teams to tailor ads for each market',
     ],
   },
   {
