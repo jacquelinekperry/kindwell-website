@@ -3,6 +3,21 @@ import Layout, { CtaBand } from '../components/Layout.jsx';
 import { INDUSTRIES, industryPath } from '../industries.js';
 import { PATHS } from '../site.js';
 
+const OTHER_BUSINESSES = [
+  'Pest control',
+  'Landscaping and pools',
+  'Auto services',
+  'Senior living',
+  'Real estate',
+  'Fitness studios',
+  'Salons and spas',
+  'Restaurants',
+  'Professional services',
+  'E-commerce brands',
+  'Nonprofits',
+  'Franchises',
+];
+
 export function IndustryCards({ exclude }) {
   return (
     <div className={`grid ${exclude ? 'grid--3' : 'grid--4'}`}>
@@ -23,16 +38,32 @@ export function IndustriesHub() {
       <section className="hero" style={{ paddingBottom: 64 }}>
         <div className="container">
           <span className="eyebrow">Industries</span>
-          <h1>Growth marketing for businesses that live on new customers.</h1>
+          <h1>Growth marketing for businesses ready for the next level.</h1>
           <p className="lead muted">
-            Every industry buys differently. A water heater emergency, a new patient visit and a software
-            demo each need their own plan. These are the industries we know best.
+            Every business is different, and knowing how to optimize for each industry is at the core of what
+            we do. A home emergency, a new patient visit and brand awareness for a new local business each need
+            their own plan. These are the industries we know best.
           </p>
         </div>
       </section>
       <section className="section section--white">
         <div className="container">
           <IndustryCards />
+        </div>
+      </section>
+      <section className="section">
+        <div className="container split" style={{ alignItems: 'start' }}>
+          <div>
+            <span className="eyebrow">And many more</span>
+            <h2>Other businesses we work with</h2>
+            <p className="muted">
+              Don’t see your industry? If your business grows by bringing in new customers, we can likely help.
+              The free audit is the easiest way to find out.
+            </p>
+          </div>
+          <div className="goals" style={{ margin: 0 }}>
+            {OTHER_BUSINESSES.map((b) => <span key={b} className="goal">{b}</span>)}
+          </div>
         </div>
       </section>
       <CtaBand />
@@ -64,7 +95,7 @@ export function IndustryPage({ slug }) {
         <div className="container split" style={{ alignItems: 'start' }}>
           <div>
             <span className="eyebrow">What we hear</span>
-            <h2>Sound familiar?</h2>
+            <h2>What we hear from owners</h2>
           </div>
           <ul className="list-check">
             {ind.challenges.map((c) => <li key={c}>{c}</li>)}
@@ -78,7 +109,7 @@ export function IndustryPage({ slug }) {
             <div className="section-head">
               <span className="eyebrow">Track record</span>
               <h2>What we've done in {ind.name.toLowerCase()}</h2>
-              <p className="lead muted">From our founder's time as CMO of a private equity-backed, multi-brand home services platform.</p>
+              <p className="lead muted">{ind.trackIntro}</p>
             </div>
             <div className="stat-band">
               {ind.stats.map(([n, l]) => (
@@ -90,7 +121,7 @@ export function IndustryPage({ slug }) {
             </div>
             {ind.brands?.length > 0 && (
               <div className="brand-strip">
-                <span>Brands we've worked with</span>
+                <span>Experience includes</span>
                 {ind.brands.map((b) => <strong key={b}>{b}</strong>)}
               </div>
             )}

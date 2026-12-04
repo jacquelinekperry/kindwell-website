@@ -131,7 +131,7 @@ export const CITIES = [
 export const LOCAL_FAQS = [
   [
     'Are you a San Diego marketing agency?',
-    'Yes. Kindwell is a San Diego growth consulting and marketing practice based in San Diego. We work with local businesses across the county, and with companies outside San Diego on paid growth and strategy.',
+    'Yes. Kindwell is a growth marketing and consulting agency based in San Diego. We work with local businesses across the county, and with companies across the US on paid media and strategy.',
   ],
   [
     'Do you meet with clients in person?',

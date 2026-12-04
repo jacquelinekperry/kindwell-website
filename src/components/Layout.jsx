@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { PATHS, CONTACT_EMAIL, LINKEDIN_URL } from '../site.js';
 import { CITIES, cityPath } from '../local.js';
+import { SERVICES, servicePath } from '../services.js';
+import { INDUSTRIES, industryPath } from '../industries.js';
 
 export function Logo({ light = false }) {
   return (
@@ -16,8 +18,8 @@ export function Logo({ light = false }) {
 }
 
 const NAV = [
-  ['Services', PATHS.Services],
-  ['Industries', PATHS.Industries],
+  ['Services', PATHS.Services, SERVICES.map((x) => [x.name, servicePath(x.slug)])],
+  ['Industries', PATHS.Industries, INDUSTRIES.map((x) => [x.name, industryPath(x.slug)])],
   ['Local Marketing', PATHS['Local Marketing']],
   ['How We Work', PATHS['How We Work']],
   ['About', PATHS.About],
@@ -41,11 +43,25 @@ function Header() {
           {open ? 'Close' : 'Menu'}
         </button>
         <nav id="site-nav" className={`nav${open ? ' open' : ''}`} aria-label="Main">
-          {NAV.map(([label, to]) => (
-            <NavLink key={to} to={to}>
-              {label}
-            </NavLink>
-          ))}
+          {NAV.map(([label, to, children]) =>
+            children ? (
+              <div className="nav-item" key={to}>
+                <NavLink to={to} className="nav-item__top" aria-haspopup="true">
+                  {label} <span className="nav-caret" aria-hidden="true">▾</span>
+                </NavLink>
+                <div className="dropdown">
+                  <Link to={to} className="dropdown__all">All {label.toLowerCase()}</Link>
+                  {children.map(([cl, ct]) => (
+                    <NavLink key={ct} to={ct}>{cl}</NavLink>
+                  ))}
+                </div>
+              </div>
+            ) : (
+              <NavLink key={to} to={to}>
+                {label}
+              </NavLink>
+            )
+          )}
           <Link to={PATHS['Free Audit']} className="btn btn--primary btn--sm">
             Free audit
           </Link>

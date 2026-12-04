@@ -46,7 +46,7 @@ export function LocalHub() {
           <span className="eyebrow">Local marketing · San Diego</span>
           <h1>A San Diego marketing agency built for local growth.</h1>
           <p className="lead muted">
-            Kindwell is a San Diego growth consulting and marketing practice based in San Diego. We help
+            Kindwell is a growth marketing and consulting agency based in San Diego. We help
             local businesses get found on Google Maps, earn more reviews, and turn nearby searches into calls,
             bookings and visits.
           </p>

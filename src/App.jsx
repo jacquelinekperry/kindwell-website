@@ -2,7 +2,8 @@ import { Routes, Route } from 'react-router-dom';
 import { PATHS } from './site.js';
 
 import Home from './pages/Home.jsx';
-import Services from './pages/Services.jsx';
+import Services, { ServicePage } from './pages/Services.jsx';
+import { SERVICES, servicePath } from './services.js';
 import HowWeWork from './pages/HowWeWork.jsx';
 import About from './pages/About.jsx';
 import FreeAudit from './pages/FreeAudit.jsx';
@@ -16,6 +17,9 @@ export default function App() {
     <Routes>
       <Route path={PATHS.Home} element={<Home />} />
       <Route path={PATHS.Services} element={<Services />} />
+      {SERVICES.map((s) => (
+        <Route key={s.slug} path={servicePath(s.slug)} element={<ServicePage slug={s.slug} />} />
+      ))}
       <Route path={PATHS.Industries} element={<IndustriesHub />} />
       {INDUSTRIES.map((i) => (
         <Route key={i.slug} path={industryPath(i.slug)} element={<IndustryPage slug={i.slug} />} />

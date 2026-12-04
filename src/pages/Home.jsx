@@ -2,41 +2,9 @@ import { Link } from 'react-router-dom';
 import Layout, { CtaBand } from '../components/Layout.jsx';
 import { PATHS } from '../site.js';
 import { IndustryCards } from './Industries.jsx';
+import { SERVICES, servicePath } from '../services.js';
 
-export const PILLARS = [
-  {
-    n: '01',
-    key: 'paid',
-    name: 'Paid media growth',
-    goal: 'More leads and revenue, faster',
-    body: 'A media strategy built for your business, with campaigns aimed at leads or revenue, whichever matters most to you. You own your ad accounts and your data, always.',
-    items: ['Google Search and Local Services Ads', 'Meta (Facebook and Instagram)', 'Yelp, Angi and lead partners', 'Reporting tied to leads and revenue'],
-  },
-  {
-    n: '02',
-    key: 'brand',
-    name: 'Brand and AI search',
-    goal: 'Get recommended',
-    body: 'More people now ask ChatGPT, Gemini and Google AI who to hire. We build the brand story and content that gets your business named in those answers.',
-    items: ['Brand positioning and story', 'Content strategy', 'AI search visibility', 'Organic social'],
-  },
-  {
-    n: '03',
-    key: 'web',
-    name: 'Website management',
-    goal: 'Turn visits into customers',
-    body: 'Fast, search-friendly websites built around the services you sell and the areas you serve, so your ads and search traffic have somewhere strong to land.',
-    items: ['New builds and redesigns', 'Moves off WordPress or Wix', 'Service and location pages', 'Ongoing updates'],
-  },
-  {
-    n: '04',
-    key: 'local',
-    name: 'Local search and reviews',
-    goal: 'Get found and chosen nearby',
-    body: 'The basics that turn nearby searches into calls: a complete Google Business Profile, a steady flow of reviews and accurate listings everywhere.',
-    items: ['Google Business Profile', 'Reviews and responses', 'Listings and local search', 'Google Maps visibility'],
-  },
-];
+export const PILLARS = SERVICES;
 
 const FIXES = [
   ['Reporting you can actually read.', 'We keep tracking and reporting simple, so you always know what your money is doing.'],
@@ -128,7 +96,7 @@ export default function Home() {
             {PILLARS.map((p) => (
               <article className="card" key={p.n}>
                 <span className="card__num">{p.n}</span>
-                <h3>{p.name}</h3>
+                <h3><Link to={servicePath(p.slug)} style={{ textDecoration: 'none' }}>{p.name}</Link></h3>
                 <span className="card__goal">{p.goal}</span>
                 <p className="muted">{p.body}</p>
                 <ul className="list-check" style={{ fontSize: 15 }}>

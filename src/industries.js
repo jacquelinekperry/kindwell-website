@@ -5,19 +5,19 @@ export const INDUSTRIES = [
   {
     slug: 'home-services',
     name: 'Home Services',
-    short: 'HVAC, plumbing, electrical, restoration, roofing, solar, home security and smart home.',
-    title: 'Home Services Marketing Consulting | HVAC, Plumbing, Roofing | Kindwell',
+    short: 'HVAC, plumbing, electrical, home security, water treatment, restoration, roofing and solar.',
+    title: 'Home Services Marketing | HVAC, Plumbing, Home Security, Solar | Kindwell',
     description:
-      'Growth consulting for HVAC, plumbing, electrical, roofing, restoration, solar and home security companies. Google Search, Local Services Ads, lead partners and local visibility.',
-    headline: 'More booked jobs, not more invoices from your agency.',
+      'Growth marketing for HVAC, plumbing, electrical, home security, roofing, restoration and solar companies. More booked jobs and higher average tickets from Google, Local Services Ads and more.',
+    headline: 'More booked jobs and higher average tickets.',
     intro:
-      'Home services is where we have the most experience. Our founder led marketing for a nine-brand home services platform, so we know how calls, booked jobs, technicians and seasonality fit together.',
-    who: ['HVAC', 'Plumbing', 'Electrical', 'Water treatment', 'Restoration', 'Roofing', 'Solar', 'Home security and smart home'],
+      'Our founder led marketing for a nine-brand home services platform and has run marketing for home security and solar companies, so we know how calls, booked jobs, technicians and seasonality fit together.',
+    who: ['HVAC', 'Plumbing', 'Electrical', 'Home security', 'Water treatment', 'Restoration', 'Roofing', 'Solar'],
     challenges: [
-      'Lead costs climb every season while call quality drops',
-      'Local Services Ads, Google Search and lead partners compete for the same customer',
-      'Agencies report on clicks while you care about booked jobs and average ticket',
-      'Several brands or locations with no single view of what is working',
+      'Lead costs keep climbing while lead quality drops',
+      'Your market is more crowded and competitive every year',
+      'You want to expand into new services or areas but aren’t sure where to start',
+      'Agencies report on clicks instead of booked jobs and revenue',
     ],
     focus: [
       ['Google Search and Local Services Ads', 'Account structure, budgets by service line and season, and LSA profile and dispute management.'],
@@ -25,23 +25,24 @@ export const INDUSTRIES = [
       ['Google Business Profiles and reviews', 'Every location complete, active and earning reviews that mention the services you want to sell.'],
       ['Multi-brand and multi-location', 'Shared reporting and playbooks across brands without losing each brand’s local identity.'],
     ],
-    proof: 'Built and ran the marketing department for a private equity-backed home services platform with nine brands across HVAC, plumbing, electrical and water treatment.',
+    proof: 'Has run marketing in-house for 11 home services brands and companies, from a nine-brand private equity-backed platform to Vivint and a venture-backed solar company.',
     // Track record shown on the Home Services page.
+    trackIntro: 'From our founder’s in-house work leading marketing for home services companies large and small.',
     stats: [
-      ['9', 'home services brands led as CMO'],
-      ['4', 'trades: HVAC, plumbing, electrical and water treatment'],
-      ['12+', 'outside agencies consolidated into one in-house team'],
-      ['14 months', 'to build the full marketing department from scratch'],
+      ['11', 'home services brands and companies marketed in-house'],
+      ['$10M', 'annual marketing budget managed across brands'],
+      ['+16.7%', 'year-over-year lead volume growth'],
+      ['$500K', 'in assisted revenue from lifecycle programs in six months'],
     ],
-    // Brand names to show as a logo strip. Leave empty to hide the strip.
-    brands: [],
+    // Company names shown in the track record. Leave empty to hide.
+    brands: ['Vivint', 'ATTYX', 'A nine-brand, private equity-backed home services platform'],
     wins: [
-      ['Built the team', 'Hired every member of a new marketing department, covering performance marketing, brand and creative, lifecycle and SEO, and marketing operations.'],
-      ['Cut agency sprawl', 'Moved from more than 12 agencies across nine brands to clear in-house ownership by channel, keeping outside partners only where they earned it.'],
-      ['Ran paid growth across every brand', 'Google Search, Local Services Ads, Meta, Yelp and lead partners, with budgets set by brand, trade and season.'],
-      ['Reported to the board', 'Board-level marketing reporting tied to calls, booked jobs and revenue for private equity ownership.'],
+      ['Ran paid growth across every brand', 'Google Search, Local Services Ads, Microsoft Ads, Meta and lead partners, with budgets set by brand, trade and season. Cut acquisition costs 30% at Vivint.'],
+      ['Reporting and call tracking', 'Board-level reporting plus call tracking and reporting that tie marketing to booked jobs and revenue.'],
       ['Manufacturer co-op programs', 'Rolled out an HVAC manufacturer co-op marketing program across five brands.'],
-      ['Brand and sponsorships', 'Led a company rebrand and negotiated sports sponsorships, including a pro team partnership, to build local brand awareness.'],
+      ['Brand and sponsorships', 'Led rebrands and activated sponsorships, including a three-brand NHL partnership and a pro soccer team.'],
+      ['Website redesigns and refreshes', 'Led website redesigns and refreshes across brands, built to turn more visits into calls and bookings.'],
+      ['SEO and AI optimization', 'Built an AI visibility program across ChatGPT, Perplexity and Google AI, lifting AI visibility 15%.'],
     ],
   },
   {

@@ -3,6 +3,7 @@
 
 import { INDUSTRIES, industryPath } from './industries.js';
 import { CITIES, LOCAL_BASE, cityPath } from './local.js';
+import { SERVICES, servicePath } from './services.js';
 
 export const SITE_URL = 'https://kindwellmarketing.com';
 export const BRAND = 'Kindwell Marketing';
@@ -31,6 +32,12 @@ export const PAGES = [
     description:
       'Growth strategy and execution across Google Search, Local Services Ads, Meta, Yelp, Google Business Profile, reviews and AI search visibility.',
   },
+  ...SERVICES.map((s) => ({
+    name: `Service: ${s.name}`,
+    path: servicePath(s.slug),
+    title: s.title,
+    description: s.description,
+  })),
   {
     name: 'Industries',
     path: '/industries/',

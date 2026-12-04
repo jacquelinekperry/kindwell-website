@@ -32,6 +32,7 @@ async function main() {
   const { PAGES, SITE_URL, BRAND, CONTACT_EMAIL } = await vite.ssrLoadModule('/src/site.js');
   const { FAQS } = await vite.ssrLoadModule('/src/pages/HowWeWork.jsx');
   const { LOCAL_FAQS, CITIES } = await vite.ssrLoadModule('/src/local.js');
+  const { SERVICES } = await vite.ssrLoadModule('/src/services.js');
 
   const org = {
     '@context': 'https://schema.org',
@@ -54,7 +55,8 @@ async function main() {
     );
 
     const ld = [org];
-    const faqs = page.name === 'How We Work' ? FAQS : page.name === 'Local Marketing' ? LOCAL_FAQS : null;
+    const svc = SERVICES.find((s) => page.name === `Service: ${s.name}`);
+    const faqs = page.name === 'How We Work' ? FAQS : page.name === 'Local Marketing' ? LOCAL_FAQS : svc ? svc.faqs : null;
     if (faqs) {
       ld.push({
         '@context': 'https://schema.org',
