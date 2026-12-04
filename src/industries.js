@@ -39,8 +39,7 @@ export const INDUSTRIES = [
     wins: [
       ['Ran paid growth across every brand', 'Google Search, Local Services Ads, Microsoft Ads, Meta and lead partners, with budgets set by brand, trade and season. Cut acquisition costs 30% at Vivint.'],
       ['Reporting and call tracking', 'Board-level reporting plus call tracking and reporting that tie marketing to booked jobs and revenue.'],
-      ['Manufacturer co-op programs', 'Rolled out an HVAC manufacturer co-op marketing program across five brands.'],
-      ['Brand and sponsorships', 'Led rebrands and activated sponsorships, including a three-brand NHL partnership and a pro soccer team.'],
+      ['Brand, sponsorships and co-op', 'Led rebrands, activated a three-brand NHL partnership and a pro soccer sponsorship, and rolled out an HVAC manufacturer co-op program across five brands.'],
       ['Lifecycle programs', 'Built customer email and text programs across brands that added $500K in assisted revenue within six months.'],
       ['Website redesigns and refreshes', 'Led website redesigns and refreshes across brands, built to turn more visits into calls and bookings.'],
       ['SEO and AI optimization', 'Built an AI visibility program across ChatGPT, Perplexity and Google AI, lifting AI visibility 15%.'],
