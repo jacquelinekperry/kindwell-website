@@ -36,7 +36,7 @@ export default function Home() {
       <section className="hero">
         <div className="container">
           <span className="eyebrow">Results-driven growth marketing</span>
-          <h1>An honest marketing partner in your corner.</h1>
+          <h1>Marketing built for your growth.</h1>
           <p className="lead muted">
             Kindwell is a growth marketing and consulting agency. We build a strategy around your goals, do
             the work, and tie every dollar to the results you care about. And we always tell you what you
