@@ -24,6 +24,13 @@ const DETAIL = {
     'Consistent name, address and phone across listings',
     'Service page and website recommendations',
   ],
+  '04': [
+    'New sites and redesigns built for speed and mobile',
+    'Moves from WordPress, Wix or Squarespace that keep your existing search rankings',
+    'Service, condition and location pages written around real searches',
+    'Clear calls to call, book or request a quote on every page',
+    'Hosting, updates and new pages as your business grows',
+  ],
   '03': [
     'A clear point of view that sets you apart locally',
     'Content that answers the questions customers actually ask',
@@ -61,7 +68,7 @@ export default function Services() {
                 {DETAIL[p.n].map((d) => <li key={d}>{d}</li>)}
               </ul>
               <p className="muted" style={{ fontSize: 15, marginTop: 16 }}>
-                Channels: {p.items.join(', ')}
+                {p.n === '04' ? 'Includes' : 'Channels'}: {p.items.join(', ')}
               </p>
             </div>
           </div>

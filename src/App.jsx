@@ -8,6 +8,8 @@ import About from './pages/About.jsx';
 import FreeAudit from './pages/FreeAudit.jsx';
 import { IndustriesHub, IndustryPage } from './pages/Industries.jsx';
 import { INDUSTRIES, industryPath } from './industries.js';
+import { LocalHub, CityPage } from './pages/Local.jsx';
+import { CITIES, cityPath } from './local.js';
 
 export default function App() {
   return (
@@ -17,6 +19,10 @@ export default function App() {
       <Route path={PATHS.Industries} element={<IndustriesHub />} />
       {INDUSTRIES.map((i) => (
         <Route key={i.slug} path={industryPath(i.slug)} element={<IndustryPage slug={i.slug} />} />
+      ))}
+      <Route path={PATHS['Local Marketing']} element={<LocalHub />} />
+      {CITIES.map((c) => (
+        <Route key={c.slug} path={cityPath(c.slug)} element={<CityPage slug={c.slug} />} />
       ))}
       <Route path={PATHS['How We Work']} element={<HowWeWork />} />
       <Route path={PATHS.About} element={<About />} />

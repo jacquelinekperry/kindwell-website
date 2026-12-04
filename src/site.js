@@ -2,6 +2,7 @@
 // Used by the app, the sitemap generator and the prerender script.
 
 import { INDUSTRIES, industryPath } from './industries.js';
+import { CITIES, LOCAL_BASE, cityPath } from './local.js';
 
 export const SITE_URL = 'https://kindwellmarketing.com';
 export const BRAND = 'Kindwell Marketing';
@@ -19,9 +20,9 @@ export const PAGES = [
   {
     name: 'Home',
     path: '/',
-    title: 'Kindwell Marketing | Growth Consulting for Local and Growing Businesses',
+    title: 'Kindwell Marketing | San Diego Marketing Agency and Growth Consulting',
     description:
-      'Senior growth consulting for home services companies, local practices and consumer brands. Strategy, paid search, Local Services Ads and local visibility, led by a former CMO.',
+      'San Diego growth consulting and marketing for home services, health care, law firms and local businesses. Paid search, Local Services Ads and local SEO, led by a former CMO.',
   },
   {
     name: 'Services',
@@ -42,6 +43,19 @@ export const PAGES = [
     path: industryPath(i.slug),
     title: i.title,
     description: i.description,
+  })),
+  {
+    name: 'Local Marketing',
+    path: LOCAL_BASE,
+    title: 'San Diego Marketing Agency | Local SEO and Google Maps Marketing | Kindwell',
+    description:
+      'San Diego marketing agency for local businesses. Google Business Profile, reviews, local SEO, Local Services Ads and AI visibility across San Diego County.',
+  },
+  ...CITIES.map((c) => ({
+    name: `City: ${c.name}`,
+    path: cityPath(c.slug),
+    title: `${c.name} Marketing Agency | Local SEO and Google Ads | Kindwell`,
+    description: `Local marketing for ${c.name} businesses: Google Business Profile, reviews, local SEO and Google Ads from a San Diego growth consultant based in the South Bay.`,
   })),
   {
     name: 'How We Work',

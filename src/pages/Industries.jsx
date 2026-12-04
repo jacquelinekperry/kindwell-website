@@ -72,6 +72,40 @@ export function IndustryPage({ slug }) {
         </div>
       </section>
 
+      {ind.stats && (
+        <section className="section section--dark">
+          <div className="container">
+            <div className="section-head">
+              <span className="eyebrow">Track record</span>
+              <h2>What we've done in {ind.name.toLowerCase()}</h2>
+              <p className="lead muted">From our founder's time as CMO of a private equity-backed, multi-brand home services platform.</p>
+            </div>
+            <div className="stat-band">
+              {ind.stats.map(([n, l]) => (
+                <div key={l}>
+                  <strong>{n}</strong>
+                  <span>{l}</span>
+                </div>
+              ))}
+            </div>
+            {ind.brands?.length > 0 && (
+              <div className="brand-strip">
+                <span>Brands we've worked with</span>
+                {ind.brands.map((b) => <strong key={b}>{b}</strong>)}
+              </div>
+            )}
+            <div className="grid grid--3" style={{ marginTop: 48 }}>
+              {ind.wins.map(([h, b]) => (
+                <div className="card" key={h}>
+                  <h3>{h}</h3>
+                  <p className="muted">{b}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="section">
         <div className="container">
           <div className="section-head">

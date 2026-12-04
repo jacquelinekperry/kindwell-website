@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { PATHS, CONTACT_EMAIL, LINKEDIN_URL } from '../site.js';
+import { CITIES, cityPath } from '../local.js';
 
 export function Logo({ light = false }) {
   return (
@@ -17,6 +18,7 @@ export function Logo({ light = false }) {
 const NAV = [
   ['Services', PATHS.Services],
   ['Industries', PATHS.Industries],
+  ['Local Marketing', PATHS['Local Marketing']],
   ['How We Work', PATHS['How We Work']],
   ['About', PATHS.About],
 ];
@@ -63,13 +65,14 @@ function Footer() {
             <Logo light />
             <p style={{ marginTop: 16 }}>
               Growth consulting for home services, health care, law firms, consumer tech and local businesses.
-              Based in San Diego, working with clients nationwide.
+              Based in San Diego's South Bay, working with clients across the county and nationwide.
             </p>
           </div>
           <div>
             <div className="footer__nav">
               <Link to={PATHS.Services}>Services</Link>
               <Link to={PATHS.Industries}>Industries</Link>
+              <Link to={PATHS['Local Marketing']}>Local Marketing</Link>
               <Link to={PATHS['How We Work']}>How We Work</Link>
               <Link to={PATHS.About}>About</Link>
               <Link to={PATHS['Free Audit']}>Free Audit</Link>
@@ -84,6 +87,12 @@ function Footer() {
               )}
             </p>
           </div>
+        </div>
+        <div className="footer__areas">
+          <span>Serving San Diego County:</span>
+          {CITIES.map((c) => (
+            <Link key={c.slug} to={cityPath(c.slug)}>{c.name}</Link>
+          ))}
         </div>
         <div className="footer__bottom">
           <span>© {year} Kindwell Marketing</span>

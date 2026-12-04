@@ -31,6 +31,7 @@ async function main() {
   const { StaticRouter } = await vite.ssrLoadModule('react-router-dom');
   const { PAGES, SITE_URL, BRAND, CONTACT_EMAIL } = await vite.ssrLoadModule('/src/site.js');
   const { FAQS } = await vite.ssrLoadModule('/src/pages/HowWeWork.jsx');
+  const { LOCAL_FAQS, CITIES } = await vite.ssrLoadModule('/src/local.js');
 
   const org = {
     '@context': 'https://schema.org',
@@ -39,8 +40,9 @@ async function main() {
     url: SITE_URL + '/',
     email: CONTACT_EMAIL,
     description: 'Growth consulting for home services companies, local practices and consumer brands.',
-    areaServed: 'US',
-    address: { '@type': 'PostalAddress', addressLocality: 'San Diego', addressRegion: 'CA', addressCountry: 'US' },
+    areaServed: [{ '@type': 'AdministrativeArea', name: 'San Diego County, CA' }, ...CITIES.map((c) => ({ '@type': 'City', name: `${c.name}, CA` }))],
+    image: SITE_URL + '/assets/jacqueline-perry.jpg',
+    address: { '@type': 'PostalAddress', addressLocality: 'Bonita', addressRegion: 'CA', addressCountry: 'US' },
     founder: { '@type': 'Person', name: 'Jacqueline Perry', jobTitle: 'Founder and Principal Consultant' },
     knowsAbout: ['Paid search', 'Local Services Ads', 'Google Business Profile', 'Local SEO', 'AI search visibility'],
   };
@@ -52,11 +54,12 @@ async function main() {
     );
 
     const ld = [org];
-    if (page.name === 'How We Work') {
+    const faqs = page.name === 'How We Work' ? FAQS : page.name === 'Local Marketing' ? LOCAL_FAQS : null;
+    if (faqs) {
       ld.push({
         '@context': 'https://schema.org',
         '@type': 'FAQPage',
-        mainEntity: FAQS.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+        mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
       });
     }
 

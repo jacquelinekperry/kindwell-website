@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import Layout, { CtaBand } from '../components/Layout.jsx';
 import { PATHS } from '../site.js';
 import { IndustryCards } from './Industries.jsx';
+import { CITIES, cityPath } from '../local.js';
 
 export const PILLARS = [
   {
@@ -25,6 +26,13 @@ export const PILLARS = [
     body: 'More people now ask ChatGPT, Gemini and Google AI who to call. We build the point of view and content that gets your business recommended.',
     items: ['Brand story and point of view', 'Content strategy', 'AI search visibility', 'Organic social'],
   },
+  {
+    n: '04',
+    name: 'Websites',
+    goal: 'Turn visits into calls',
+    body: 'Fast, search-friendly websites built around the services you sell and the areas you serve, so your ads and local search have somewhere strong to land.',
+    items: ['New builds and redesigns', 'Moves off WordPress or Wix', 'Service and location pages', 'Ongoing updates'],
+  },
 ];
 
 export default function Home() {
@@ -32,7 +40,7 @@ export default function Home() {
     <Layout>
       <section className="hero">
         <div className="container">
-          <span className="eyebrow">Growth consulting</span>
+          <span className="eyebrow">San Diego growth consulting</span>
           <h1>Senior marketing leadership, without the agency baggage.</h1>
           <p className="lead muted">
             Kindwell is a growth consulting practice for home services companies, local practices and
@@ -93,10 +101,10 @@ export default function Home() {
         <div className="container">
           <div className="section-head">
             <span className="eyebrow">What we do</span>
-            <h2>Three ways we help you grow</h2>
+            <h2>Four ways we help you grow</h2>
             <p className="lead muted">Hire us for one area or bring them together. Each one maps to a business goal.</p>
           </div>
-          <div className="grid grid--3">
+          <div className="grid grid--2">
             {PILLARS.map((p) => (
               <article className="card" key={p.n}>
                 <span className="card__num">{p.n}</span>
@@ -156,11 +164,33 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section section--dark">
+        <div className="container split">
+          <div>
+            <span className="eyebrow">Local marketing</span>
+            <h2>A San Diego marketing partner with South Bay roots.</h2>
+            <p className="muted">
+              We help San Diego businesses show up first on Google Maps, earn more reviews and turn nearby
+              searches into calls. From Chula Vista to Escondido.
+            </p>
+            <Link to={PATHS['Local Marketing']} className="btn btn--primary btn--sm">San Diego local marketing</Link>
+          </div>
+          <div className="goals" style={{ margin: 0 }}>
+            {CITIES.map((c) => (
+              <Link key={c.slug} to={cityPath(c.slug)} className="goal" style={{ textDecoration: 'none' }}>{c.name}</Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="section section--white">
         <div className="container split">
-          <blockquote className="quote">
-            "I spent years on the client side hiring agencies. Kindwell is how I wish those engagements had gone."
-          </blockquote>
+          <div className="founder">
+            <img src="/assets/jacqueline-perry.jpg" alt="Jacqueline Perry, founder of Kindwell Marketing" width="800" height="1000" loading="lazy" />
+            <blockquote className="quote">
+              "I spent years on the client side hiring agencies. Kindwell is how I wish those engagements had gone."
+            </blockquote>
+          </div>
           <div>
             <span className="eyebrow">About the founder</span>
             <p>

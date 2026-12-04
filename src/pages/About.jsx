@@ -31,7 +31,8 @@ const ROLES = [
     org: 'Local chiropractic practice, San Diego',
     summary: 'Helped acquire a neighborhood practice and runs its marketing hands-on.',
     points: [
-      'Rebuilt the website with search-friendly condition and treatment pages',
+      'Rebuilt the website from WordPress to a fast modern site, keeping every existing search ranking URL',
+      'Added search-friendly condition and treatment pages',
       'Runs the Google Business Profile, local search and review program',
       'Handles the business side too, from billing transitions to vendor decisions',
     ],
@@ -42,7 +43,8 @@ export default function About() {
   return (
     <Layout>
       <section className="hero" style={{ paddingBottom: 64 }}>
-        <div className="container">
+        <div className="container split about-hero">
+          <div>
           <span className="eyebrow">About</span>
           <h1>I've been the client. That's why Kindwell works the way it does.</h1>
           <p className="lead muted">
@@ -50,6 +52,15 @@ export default function About() {
             led marketing in-house, at billion-dollar companies and at small businesses, and I spent a lot
             of that time hiring and managing agencies.
           </p>
+          <p className="muted">Based in San Diego's South Bay.</p>
+          </div>
+          <img
+            className="headshot"
+            src="/assets/jacqueline-perry.jpg"
+            alt="Jacqueline Perry, founder and principal consultant at Kindwell Marketing"
+            width="800"
+            height="1000"
+          />
         </div>
       </section>
 
@@ -143,6 +154,7 @@ export default function About() {
               'Incrementality testing',
               'Multi-brand strategy',
               'Google Business Profile',
+              'Websites',
               'Reviews',
               'AI search visibility',
               'Team building',

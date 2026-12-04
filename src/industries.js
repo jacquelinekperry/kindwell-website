@@ -26,6 +26,23 @@ export const INDUSTRIES = [
       ['Multi-brand and multi-location', 'Shared reporting and playbooks across brands without losing each brand’s local identity.'],
     ],
     proof: 'Built and ran the marketing department for a private equity-backed home services platform with nine brands across HVAC, plumbing, electrical and water treatment.',
+    // Track record shown on the Home Services page.
+    stats: [
+      ['9', 'home services brands led as CMO'],
+      ['4', 'trades: HVAC, plumbing, electrical and water treatment'],
+      ['12+', 'outside agencies consolidated into one in-house team'],
+      ['14 months', 'to build the full marketing department from scratch'],
+    ],
+    // Brand names to show as a logo strip. Leave empty to hide the strip.
+    brands: [],
+    wins: [
+      ['Built the team', 'Hired every member of a new marketing department, covering performance marketing, brand and creative, lifecycle and SEO, and marketing operations.'],
+      ['Cut agency sprawl', 'Moved from more than 12 agencies across nine brands to clear in-house ownership by channel, keeping outside partners only where they earned it.'],
+      ['Ran paid growth across every brand', 'Google Search, Local Services Ads, Meta, Yelp and lead partners, with budgets set by brand, trade and season.'],
+      ['Reported to the board', 'Board-level marketing reporting tied to calls, booked jobs and revenue for private equity ownership.'],
+      ['Manufacturer co-op programs', 'Rolled out an HVAC manufacturer co-op marketing program across five brands.'],
+      ['Brand and sponsorships', 'Led a company rebrand and negotiated sports sponsorships, including a pro team partnership, to build local brand awareness.'],
+    ],
   },
   {
     slug: 'health-care',
